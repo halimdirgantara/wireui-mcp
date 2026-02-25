@@ -1,0 +1,19 @@
+{
+    "name": "wireui-docs-mcp",
+    "version": "1.0.0",
+    "description": "Standalone MCP server for offline WireUI documentation search",
+    "type": "module",
+    "bin": {
+        "wireui-docs-mcp": "server.js"
+    },
+    "scripts": {
+        "crawl": "node crawler.js",
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.18.0",
+        "cheerio": "^1.0.0-rc.12",
+        "node-fetch": "^3.3.2",
+        "zod": "^3.25.0"
+    }
+}
